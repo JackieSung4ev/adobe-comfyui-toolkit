@@ -1,0 +1,40 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+*.bak
+
+# Adobe generated or heavy working files
+*.psd
+*.psb
+*.ai
+*.ait
+*.indd
+
+# Exported documents and media
+*.pdf
+*.tif
+*.tiff
+*.mp4
+*.mov
+*.avi
+*.webm
+
+# ComfyUI local runtime data
+**/input/
+**/output/
+**/outputs/
+**/temp/
+**/models/
+**/custom_nodes/
+
+# Model weights
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+
